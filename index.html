@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lista de compras</title>
+  <meta name="theme-color" content="#1f7a52" id="themeColorMeta" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Compras" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2244%22%20fill%3D%22%231f7a52%22%2F%3E%3Cpath%20d%3D%22M58%2078h76l-8%2070H66l-8-70z%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2211%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M74%2078V64a22%2022%200%200%201%2044%200v14%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M80%20112l12%2012%2022-24%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2244%22%20fill%3D%22%231f7a52%22%2F%3E%3Cpath%20d%3D%22M58%2078h76l-8%2070H66l-8-70z%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2211%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M74%2078V64a22%2022%200%200%201%2044%200v14%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M80%20112l12%2012%2022-24%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E" />
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%20%22Mi%20lista%20de%20compras%22%2C%20%22short_name%22%3A%20%22Compras%22%2C%20%22description%22%3A%20%22Lista%20de%20compras%20personal%20con%20categor%C3%ADas%2C%20precios%20y%20sincronizaci%C3%B3n.%22%2C%20%22start_url%22%3A%20%22.%2F%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23f5f7f6%22%2C%20%22theme_color%22%3A%20%22%231f7a52%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%2520192%2520192%2522%253E%253Crect%2520width%253D%2522192%2522%2520height%253D%2522192%2522%2520rx%253D%252244%2522%2520fill%253D%2522%25231f7a52%2522%252F%253E%253Cpath%2520d%253D%2522M58%252078h76l-8%252070H66l-8-70z%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252211%2522%2520stroke-linejoin%253D%2522round%2522%252F%253E%253Cpath%2520d%253D%2522M74%252078V64a22%252022%25200%25200%25201%252044%25200v14%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252211%2522%2520stroke-linecap%253D%2522round%2522%252F%253E%253Cpath%2520d%253D%2522M80%2520112l12%252012%252022-24%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523ffffff%2522%2520stroke-width%253D%252211%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%252F%253E%253C%252Fsvg%253E%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image%2Fsvg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%22%7D%5D%7D" />
   <style>
     :root {
       --bg: #f5f7f6;
@@ -860,6 +868,10 @@
     function applyTheme(theme) {
       const isDark = theme === "dark";
       document.documentElement.dataset.theme = isDark ? "dark" : "light";
+      const themeColorMeta = document.getElementById("themeColorMeta");
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute("content", isDark ? "#111614" : "#1f7a52");
+      }
       if (themeToggleBtn) {
         themeToggleBtn.textContent = isDark ? "☀ Claro" : "☾ Oscuro";
         themeToggleBtn.setAttribute(
